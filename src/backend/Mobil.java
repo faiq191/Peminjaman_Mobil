@@ -40,5 +40,10 @@ public class Mobil extends Item{
         this.harga = harga;
     }
     
+    // Daffa
+@Override
+public String toString() {
+    return this.nama; // Ini bikin ComboBox menampilkan nama mobilnya
+}
 
 }
